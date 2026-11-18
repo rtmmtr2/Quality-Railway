@@ -1,0 +1,11 @@
+{
+  "loader": "forge:obj",
+  "ambientocclusion": false,
+  "flip_v": true,
+  "render_type": "cutout_mipped",
+  "model": "qr:models/block/catenary/standard/catenary_middle.obj",
+  "textures": {
+    "m_1c2eb0b3-b148-2fd8-adfc-098b30c1d255": "qr:block/catenary/standard/catenary_middle",
+    "particle": "qr:block/catenary/standard/catenary_middle"
+  }
+}

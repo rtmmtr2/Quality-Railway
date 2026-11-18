@@ -1,0 +1,11 @@
+{
+  "loader": "forge:obj",
+  "ambientocclusion": false,
+  "flip_v": true,
+  "render_type": "cutout_mipped",
+  "model": "qr:models/block/catenary/generate/insulator.obj",
+  "textures": {
+    "m_6d7079fa-5d58-a720-5106-6fe75ec40e91": "qr:block/catenary/generate/insulator",
+    "particle": "qr:block/catenary/generate/insulator"
+  }
+}

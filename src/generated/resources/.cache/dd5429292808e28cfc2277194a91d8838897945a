@@ -1,0 +1,5 @@
+// 1.20.1	2026-11-14T23:08:22.8156176	Tags for minecraft:block mod id qr
+c24faa6cf6e01a2b3c9374795ef81f2a06d92fc8 data/create/tags/blocks/girdable_tracks.json
+c24faa6cf6e01a2b3c9374795ef81f2a06d92fc8 data/create/tags/blocks/tracks.json
+93cb7617712ddb5e5abbf9fee72b23cf91d65f75 data/forge/tags/blocks/relocation_not_supported.json
+c24faa6cf6e01a2b3c9374795ef81f2a06d92fc8 data/minecraft/tags/blocks/mineable/pickaxe.json

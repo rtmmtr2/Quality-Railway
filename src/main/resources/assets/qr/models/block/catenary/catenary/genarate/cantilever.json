@@ -1,0 +1,11 @@
+{
+  "loader": "forge:obj",
+  "ambientocclusion": false,
+  "flip_v": true,
+  "render_type": "cutout_mipped",
+  "model": "qr:models/block/catenary/generate/cantilever.obj",
+  "textures": {
+    "m_2ae0315d-9c69-2936-e3e7-eec1d14a1a3e": "qr:block/catenary/generate/cantilever",
+    "particle": "qr:block/catenary/generate/cantilever"
+  }
+}

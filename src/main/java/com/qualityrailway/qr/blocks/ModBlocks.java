@@ -4,17 +4,10 @@ import com.qualityrailway.qr.blocks.doors.TrainDoorBlock;
 import com.qualityrailway.qr.interaction.TrainDoorInteraction;
 import com.qualityrailway.qr.qr;
 import com.simibubi.create.AllInteractionBehaviours;
-import com.simibubi.create.AllTags;
-import com.simibubi.create.Create;
 import com.simibubi.create.content.contraptions.behaviour.MovingInteractionBehaviour;
 import com.simibubi.create.content.trains.track.*;
-import com.simibubi.create.foundation.data.CreateRegistrate;
-import com.simibubi.create.foundation.data.SharedProperties;
-import com.tterrag.registrate.util.entry.BlockEntry;
-import net.minecraft.client.renderer.RenderType;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
-import net.minecraft.world.level.material.MapColor;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
@@ -29,9 +22,6 @@ import com.qualityrailway.qr.blocks.gates.*;
 import net.minecraft.world.level.block.Block;
 
 import net.minecraft.world.level.block.SoundType;
-
-import static com.simibubi.create.Create.REGISTRATE;
-import static com.simibubi.create.foundation.data.TagGen.pickaxeOnly;
 
 
 public class ModBlocks {
@@ -482,6 +472,7 @@ public class ModBlocks {
                     () -> new TrainDoorBlock(Block.Properties.of()
                             .strength(2.0f, 6.0f)
                             .noOcclusion()));
+
 
 
     public static void registerInteractionBehaviours() {

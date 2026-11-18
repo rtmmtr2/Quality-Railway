@@ -1,0 +1,13 @@
+// 1.20.1	2026-11-14T23:08:22.8106202	Registrate Provider for qr [Recipes, Advancements, Loot Tables, Tags (blocks), Tags (items), Tags (fluids), Tags (entity_types), Blockstates, Item models, Lang (en_us/en_ud)]
+e74d981c731dbfe0ab0824fcb389edb5ba4339c6 assets/qr/lang/en_ud.json
+183a7cc64b13f1f3455ce95d16b87a5057111740 assets/qr/lang/en_us.json
+c24faa6cf6e01a2b3c9374795ef81f2a06d92fc8 data/create/tags/blocks/girdable_tracks.json
+c24faa6cf6e01a2b3c9374795ef81f2a06d92fc8 data/create/tags/blocks/tracks.json
+c24faa6cf6e01a2b3c9374795ef81f2a06d92fc8 data/create/tags/items/tracks.json
+93cb7617712ddb5e5abbf9fee72b23cf91d65f75 data/forge/tags/blocks/relocation_not_supported.json
+c24faa6cf6e01a2b3c9374795ef81f2a06d92fc8 data/minecraft/tags/blocks/mineable/pickaxe.json
+f21ac87bdb9eed0ab33e8030e39bbdf9e92b9e17 data/qr/loot_tables/blocks/hxd3c_backward_bogey.json
+95b856036e1519d056383bae08c3fffa7f7a448d data/qr/loot_tables/blocks/hxd3c_bogey.json
+cd6e171af019880ded564d2ac626c65b723a7d1a data/qr/loot_tables/blocks/node_track.json
+b3d397fc60d9bfd93cbf5e172e872302ec59a838 data/qr/loot_tables/blocks/track_standard_38kg.json
+8df42f0744ef49038139fd4a55d00fe31ba8b037 data/qr/loot_tables/blocks/track_standard_43kg.json

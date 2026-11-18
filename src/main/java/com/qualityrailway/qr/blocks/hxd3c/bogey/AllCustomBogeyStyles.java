@@ -44,6 +44,7 @@ public class AllCustomBogeyStyles {
                     .properties(p -> p.noOcclusion().strength(2.0f, 3.0f))
                     .blockstate((c, p) -> {})   // 使用手动 blockstates
                     .item()
+                    .model((c, p) -> {})
                     .build()
                     .register();
 
@@ -54,6 +55,7 @@ public class AllCustomBogeyStyles {
                     .properties(p -> p.noOcclusion().strength(2.0f, 3.0f))
                     .blockstate((c, p) -> {})   // 使用手动 blockstates
                     .item()
+                    .model((c, p) -> {})
                     .build()
                     .register();
 

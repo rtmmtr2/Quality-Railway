@@ -12,7 +12,7 @@ import static com.qualityrailway.qr.register.QRRegistrate.MODID;
 
 public class AllTrackMaterial {
 
-    // 自定义 30kg 轨道，使用 1435mm 轨距 (半轨距 0.7175)
+    // 自定义 38kg 轨道，使用 1435mm 轨距 (半轨距 0.7175)
     public static final GaugeTrackMaterial TRACK_38KG =
             new GaugeTrackMaterial(
                     new ResourceLocation(MODID, "track_standard_38kg"),

@@ -5,7 +5,10 @@
   "plugin": "com.qualityrailway.qr.mixin.MixinPlugin",
   "refmap": "true",
   "mixins": [
-    "MixinBezierConnection"
+    "MixinBezierConnection",
+    "TrackPlacementMixin",
+    "VecHelperMixin",
+    "PlacementInfoAccessor"
   ],
   "injectors": {
     "defaultRequire": 1

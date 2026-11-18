@@ -1,4 +1,5 @@
 package com.qualityrailway.qr;
+import com.qualityrailway.qr.blocks.ModBlocks;
 import com.qualityrailway.qr.blocks.track.AllTracks;
 import com.qualityrailway.qr.items.ModItems;
 import net.minecraft.core.registries.Registries;
@@ -16,11 +17,11 @@ public class ModCreativeTab {
     public static CreativeModeTab RAILWAY_TOOLS;
     public static CreativeModeTab SIGNS;
     public static CreativeModeTab TRACKS;
+    public static CreativeModeTab CATENARY;
 
     @SubscribeEvent
     public static void registerCreativeModeTabs(RegisterEvent event) {
         event.register(Registries.CREATIVE_MODE_TAB, helper -> {
-            // 注册三个标签页
             TRAINS = CreativeModeTab.builder()
                     .title(Component.translatable("itemGroup.qr.trains"))
                     .icon(() -> new ItemStack(ModItems.qr_item.get()))
@@ -38,7 +39,6 @@ public class ModCreativeTab {
             TRACKS = CreativeModeTab.builder()
                     .title(Component.translatable("itemGroup.qr.tracks"))
                     .icon(() -> new ItemStack(AllTracks.TRACK_STANDARD_38KG.get()))
-                    .icon(() -> new ItemStack(AllTracks.TRACK_STANDARD_43KG.get()))
                     .build();
 
             // 注册到游戏

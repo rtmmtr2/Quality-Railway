@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "shape=zo,locked=false": {
+      "model": "qr:block/track/node_track"
+    },
+    "locked=false": {
+      "model": "qr:block/track/node_track"
+    },
+    "locked=true": {
+      "model": "minecraft:block/air"
+    }
+  }
+}

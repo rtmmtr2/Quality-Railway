@@ -1,0 +1,11 @@
+{
+  "loader": "forge:obj",
+  "ambientocclusion": false,
+  "flip_v": true,
+  "render_type": "cutout_mipped",
+  "model": "qr:models/block/catenary/generate/holder.obj",
+  "textures": {
+    "m_2769c892-8ea6-4e29-5e65-00d6a05f2c56": "qr:block/catenary/generate/holder",
+    "particle": "qr:block/catenary/generate/holder"
+  }
+}

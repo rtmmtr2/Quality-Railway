@@ -10,14 +10,14 @@ import com.qualityrailway.qr.blocks.track.AllTracks;
 import com.qualityrailway.qr.event.KeyBindings;
 import com.qualityrailway.qr.items.ModItems;
 import com.qualityrailway.qr.sound.ModSounds;
+import net.minecraftforge.api.distmarker.Dist;
+import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.fml.DistExecutor;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
-import net.minecraftforge.api.distmarker.Dist;
-import net.minecraftforge.common.MinecraftForge;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
@@ -34,11 +34,12 @@ public class qr {
         ModSounds.SOUNDS.register(bus);
         AllTracks.register();
         AllCustomBogeyStyles.register();
+
         AllBlockEntities.register();
         QRRegistrate.REGISTRATE.getClass();
         ModBlockEntities.BLOCK_ENTITIES.register(bus);
-        MinecraftForge.EVENT_BUS.register(this);
 
+        MinecraftForge.EVENT_BUS.register(this);
         bus.addListener(this::onClientSetup);
         bus.addListener(this::onCommonSetup);
 
@@ -61,6 +62,4 @@ public class qr {
         });
         LOGGER.info("Common setup complete");
     }
-
-    // ✅ 删除了 ClientTickHandler，统一由 ClientEvents 处理
 }
